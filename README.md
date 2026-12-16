@@ -1,36 +1,78 @@
 <h1 align="left">Hello there! 👋 What's up?</h1>
 
-<p align="left">My name is Caíque Rodrigues Soares, also known as "BrutalDeath", which has been my IGN for years. I decided to use a similar nickname as a software developer: BrutalDev.</p>
-<p align="left">I'm a <strong>Frontend Software Developer</strong> and <strong>UI/UX Designer</strong>. I keep studying to become a Full Stack Developer and I'm also focusing on AI field.</p>
+<p align="left">
+  I'm <strong>Caíque Rodrigues Soares</strong>, known online as <strong>"BrutalDeath"</strong> — my IGN for years. I kept the identity and adapted it for development: <strong>BrutalDev</strong>.
+</p>
+<p align="left">
+  I'm a <strong>Frontend Developer</strong> and <strong>UI/UX Designer</strong> based in Rio de Janeiro, Brazil. I'm always learning, aiming to become a <strong>Full Stack Developer</strong> with a growing focus on <strong>AI</strong>.
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-2da44e?style=for-the-badge" alt="Open to work" />
+</p>
 
 <h2 align="left">About me</h2>
 
 <p align="left">
-✨ Creating bugs since 2023.<br>
-📚 I'm currently enrolled in two specializations: Distributed Software Architecture and Applied AI.<br>
-🎯 I'm pursuing my first job opportunity in the tech industry as an intern/trainee or jr. software developer.<br>
-🎲 Fun fact: Born and raised in Bahia, but living in Rio de Janeiro since 2016.
+  ✨ Creating bugs since 2023.<br>
+  🎯 Looking for my first opportunity as an intern or junior developer.<br>
+  🎲 Fun fact: born and raised in Bahia, living in Rio de Janeiro since 2016.
 </p>
 
-<h2 align="left">I have some practical experience with:</h2>
+<h2 align="left">🎓 Education</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=vscode,git,js,html,css,sass,bootstrap,figma,py,php,mysql" alt="Technologies" />
+  🤖 <strong>Applied Artificial Intelligence</strong> — <a href="https://www.ufpr.br">UFPR</a> · in progress<br>
+  🧩 <strong>Distributed Software Architecture</strong> — <a href="https://www.pucminas.br">PUC Minas</a> · in progress<br>
+  💻 <strong>Systems Analysis and Development</strong> — <a href="https://www.pucminas.br">PUC Minas</a> · graduated in 2025
 </p>
 
-<p align="left">If you'd like to message me for some specific reason, you can find my profiles on social media in the links below.</p>
+<h2 align="left">🚀 Featured projects</h2>
+
+<div align="center">
+  <a href="https://github.com/brutal-dev/FOHCC">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=FOHCC&theme=dark&hide_border=true" alt="FOHCC" />
+  </a>
+  <a href="https://github.com/brutal-dev/Refrata4TV">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=Refrata4TV&theme=dark&hide_border=true" alt="Refrata4TV" />
+  </a>
+</div>
+
+<p align="left">
+  <strong>FOHCC</strong> — an unofficial rebuild, in Rust/egui, of the control center for the Fantech Octane HG23 headset: a from-scratch reverse-engineering project.<br>
+  <strong>Refrata4TV</strong> — brings the Refrata desktop player to Android TV, with D-pad support, a 10-foot UI, AV1 decoding and Chromecast.
+</p>
+
+<h2 align="left">🛠️ Tech stack</h2>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=js,py,php,html,css,sass,bootstrap,mysql" alt="Languages, frameworks and databases" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and design" />
+</p>
+
+<!-- Tip: when you pick up React / TypeScript / Node.js, add them to the icon list above — recruiters filter by those keywords. -->
+
+<h2 align="left">📊 GitHub stats</h2>
+
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats" />
+  <img height="150" src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3" alt="GitHub streak" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+</div>
+
+<h2 align="left">🤝 Let's connect</h2>
+
+<p align="left">
+  Feel free to reach out — you can find me on the links below.
+</p>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/caique-rodrigues-soares" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
   </a>
-  <a href="https://discord.com/users/286845634412019712" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/discord/default.svg" width="52" height="40" alt="Discord" />
+  <a href="mailto:caiquerds@yahoo.com">
+    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email" />
   </a>
 </p>
-
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true" alt="stats" />
-  <img src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3" height="150" alt="streak graph" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true" alt="languages" />  
-</div>
