@@ -60,9 +60,9 @@
 <h2 align="left">📊 GitHub stats</h2>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true&title_color=3688c2&icon_color=5db152&text_color=fcfcfc" alt="GitHub stats" />
-  <img height="150" src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3&ring=3688c2&fire=5db152&currStreakNum=fcfcfc&currStreakLabel=5db152" alt="GitHub streak" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true&bg_color=414e54&title_color=fcfcfc&icon_color=5db152&text_color=fcfcfc" alt="GitHub stats" />
+  <img height="150" src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3&background=414e54&ring=5db152&fire=fcfcfc&currStreakNum=fcfcfc&currStreakLabel=fcfcfc&sideNums=fcfcfc&sideLabels=fcfcfc&dates=fcfcfc" alt="GitHub streak" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true&bg_color=414e54&title_color=fcfcfc&text_color=fcfcfc" alt="Top languages" />
 </div>
 
 <h2 align="left">🤝 Let's connect</h2>
