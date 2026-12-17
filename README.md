@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5eb253?style=for-the-badge&labelColor=445158" alt="Status: Full Stack in progress" />
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3689c3?style=for-the-badge&labelColor=445158" alt="Open to work" />
   <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5eb253&labelColor=445158&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
+  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=2EA44F&labelColor=445158&style=for-the-badge" alt="Open source: TVSC, FOHCC, Refrata4TV" />
 </p>
 
 <h2 align="left">About me</h2>
@@ -41,11 +42,15 @@
   <a href="https://github.com/brutal-dev/Refrata4TV">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=Refrata4TV&theme=dark&hide_border=true" alt="Refrata4TV" />
   </a>
+  <a href="https://github.com/brutal-dev/TVSC">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=TVSC&theme=dark&hide_border=true" alt="TVSC" />
+  </a>
 </div>
 
 <p align="left">
   <strong>FOHCC</strong> — an unofficial rebuild, in Rust/egui, of the control center for the Fantech Octane HG23 headset: a from-scratch reverse-engineering project.<br>
-  <strong>Refrata4TV</strong> — brings the Refrata desktop player to Android TV, with D-pad support, a 10-foot UI, AV1 decoding and Chromecast.
+  <strong>Refrata4TV</strong> — brings the Refrata desktop player to Android TV, with D-pad support, a 10-foot UI, AV1 decoding and Chromecast.<br>
+  <strong>TVSC</strong> — Android TV 9+ screen comfort: dimming overlay, night mode and time-window scheduling; D-pad, pt-BR/EN, WCAG 2.2 AA, MIT.
 </p>
 
 <h2 align="left">🛠️ Tech stack</h2>
