@@ -9,7 +9,7 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-3688c2?style=for-the-badge&labelColor=414e54" alt="Status: Full Stack in progress" />
-  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-2da44e?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3688c2?style=for-the-badge&labelColor=414e54" alt="Open to work" />
 </p>
 
 <h2 align="left">About me</h2>
