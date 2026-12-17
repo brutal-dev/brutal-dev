@@ -8,10 +8,10 @@
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3689c3&labelColor=435157&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
-  <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5eb253?style=for-the-badge&labelColor=435157" alt="Status: Full Stack in progress" />
-  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3689c3?style=for-the-badge&labelColor=435157" alt="Open to work" />
-  <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5eb253&labelColor=435157&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
+  <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3689c3&labelColor=445158&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
+  <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5eb253?style=for-the-badge&labelColor=445158" alt="Status: Full Stack in progress" />
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3689c3?style=for-the-badge&labelColor=445158" alt="Open to work" />
+  <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5eb253&labelColor=445158&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
 </p>
 
 <h2 align="left">About me</h2>
@@ -62,9 +62,9 @@
 <h2 align="left">📊 GitHub stats</h2>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true&bg_color=435157&title_color=fcfcfc&icon_color=5eb253&text_color=fcfcfc" alt="GitHub stats" />
-  <img height="150" src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3&background=435157&ring=5eb253&fire=fcfcfc&currStreakNum=fcfcfc&currStreakLabel=fcfcfc&sideNums=fcfcfc&sideLabels=fcfcfc&dates=fcfcfc" alt="GitHub streak" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true&bg_color=435157&title_color=fcfcfc&text_color=fcfcfc" alt="Top languages" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true&bg_color=445158&title_color=fcfcfc&icon_color=5eb253&text_color=fcfcfc" alt="GitHub stats" />
+  <img height="150" src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3&background=445158&ring=5eb253&fire=fcfcfc&currStreakNum=fcfcfc&currStreakLabel=fcfcfc&sideNums=fcfcfc&sideLabels=fcfcfc&dates=fcfcfc" alt="GitHub streak" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true&bg_color=445158&title_color=fcfcfc&text_color=fcfcfc" alt="Top languages" />
 </div>
 
 <h2 align="left">🤝 Let's connect</h2>
