@@ -11,6 +11,7 @@
   <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3688c2&labelColor=414e54&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
   <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5db152?style=for-the-badge&labelColor=414e54" alt="Status: Full Stack in progress" />
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3688c2?style=for-the-badge&labelColor=414e54" alt="Open to work" />
+  <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5db152&labelColor=414e54&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
 </p>
 
 <h2 align="left">About me</h2>
@@ -19,6 +20,7 @@
   ✨ Building since 2023 — from reverse engineering to Full Stack.<br>
   🎯 Looking for my first opportunity as an intern or junior developer.<br>
   🗣️ Bilingual — 🇧🇷 native PT-BR · 🇺🇸 English C1 (American).<br>
+  🤖 AI-assisted workflow — agents, MCP and harnesses in daily development.<br>
   📍 Born in Bahia, living in Rio de Janeiro since 2016.
 </p>
 
