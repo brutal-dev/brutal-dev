@@ -1,4 +1,4 @@
-<h1 align="left">Hello there! 👋 What's up?</h1>
+<h1 align="left">Frontend Developer & UI/UX Designer</h1>
 
 <p align="left">
   I'm <strong>Caíque Rodrigues Soares</strong>, known online as <strong>"BrutalDeath"</strong> — my IGN for years. I kept the identity and adapted it for development: <strong>BrutalDev</strong>.
@@ -16,10 +16,10 @@
 <h2 align="left">About me</h2>
 
 <p align="left">
-  ✨ Creating bugs since 2023.<br>
+  ✨ Building since 2023 — from reverse engineering to Full Stack.<br>
   🎯 Looking for my first opportunity as an intern or junior developer.<br>
   🗣️ Bilingual — 🇧🇷 native PT-BR · 🇺🇸 English C1 (American).<br>
-  🎲 Fun fact: born and raised in Bahia, living in Rio de Janeiro since 2016.
+  📍 Born in Bahia, living in Rio de Janeiro since 2016.
 </p>
 
 <h2 align="left">🎓 Education</h2>
