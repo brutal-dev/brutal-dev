@@ -4,10 +4,11 @@
   I'm <strong>Caíque Rodrigues Soares</strong>, known online as <strong>"BrutalDeath"</strong> — my IGN for years. I kept the identity and adapted it for development: <strong>BrutalDev</strong>.
 </p>
 <p align="left">
-  I'm a <strong>Frontend Developer</strong> and <strong>UI/UX Designer</strong> based in Rio de Janeiro, Brazil. I'm always learning, aiming to become a <strong>Full Stack Developer</strong> with a growing focus on <strong>AI</strong>.
+  I'm a <strong>Frontend Developer</strong> and <strong>UI/UX Designer</strong> based in Rio de Janeiro, Brazil. I'm always learning, currently building <strong>Full Stack</strong> projects with a growing focus on <strong>AI</strong>.
 </p>
 
 <p align="left">
+  <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-3688c2?style=for-the-badge&labelColor=414e54" alt="Status: Full Stack in progress" />
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-2da44e?style=for-the-badge" alt="Open to work" />
 </p>
 
