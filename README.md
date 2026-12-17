@@ -8,7 +8,7 @@
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/LANGUAGES-PT%2DBR%20native%20%7C%20EN%20C1-3688c2?style=for-the-badge&labelColor=414e54" alt="Languages: PT-BR native | EN C1" />
+  <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3688c2&labelColor=414e54&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
   <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5db152?style=for-the-badge&labelColor=414e54" alt="Status: Full Stack in progress" />
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3688c2?style=for-the-badge&labelColor=414e54" alt="Open to work" />
 </p>
@@ -18,7 +18,7 @@
 <p align="left">
   ✨ Creating bugs since 2023.<br>
   🎯 Looking for my first opportunity as an intern or junior developer.<br>
-  🗣️ Bilingual — 🇧🇷 native PT-BR · 🇬🇧 English C1 (advanced).<br>
+  🗣️ Bilingual — 🇧🇷 native PT-BR · 🇺🇸 English C1 (American).<br>
   🎲 Fun fact: born and raised in Bahia, living in Rio de Janeiro since 2016.
 </p>
 
