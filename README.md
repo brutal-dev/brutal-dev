@@ -1,18 +1,18 @@
-<h1 align="left">Frontend Developer & UI/UX Designer</h1>
+<h1 align="left">AI Driven Development — Full Stack</h1>
 
 <p align="left">
   I'm <strong>Caíque Rodrigues Soares</strong>, known online as <strong>"BrutalDeath"</strong> — my IGN for years. I kept the identity and adapted it for development: <strong>BrutalDev</strong>.
 </p>
 <p align="left">
-  I'm a <strong>Frontend Developer</strong> and <strong>UI/UX Designer</strong> based in Rio de Janeiro, Brazil. I'm always learning, currently building <strong>Full Stack</strong> projects with a growing focus on <strong>AI</strong>.
+  I'm an <strong>AI-driven Full Stack developer</strong> based in Rio de Janeiro, Brazil: with AI agents — MCP and harnesses in my daily loop — I build complete applications end to end, frontend, backend, tooling and docs. Always learning, always shipping.
 </p>
 
 <p align="left">
   <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3689c3&labelColor=445158&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
   <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5eb253?style=for-the-badge&labelColor=445158" alt="Status: Full Stack in progress" />
-  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Frontend%20Intern%20%7C%20Junior%20Developer-3689c3?style=for-the-badge&labelColor=445158" alt="Open to work" />
+  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Full%20Stack%20%7C%20AI-Driven-3689c3?style=for-the-badge&labelColor=445158" alt="Open to work: Full Stack | AI-Driven" />
   <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5eb253&labelColor=445158&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
-  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=2EA44F&labelColor=445158&style=for-the-badge" alt="Open source: TVSC, FOHCC, Refrata4TV" />
+  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=jsoncore%20%7C%20TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=2EA44F&labelColor=445158&style=for-the-badge" alt="Open source: jsoncore, TVSC, FOHCC, Refrata4TV" />
 </p>
 
 <h2 align="left">About me</h2>
@@ -21,7 +21,7 @@
   ✨ Building since 2023 — from reverse engineering to Full Stack.<br>
   🎯 Looking for my first opportunity as an intern or junior developer.<br>
   🗣️ Bilingual — 🇧🇷 native PT-BR · 🇺🇸 English C1 (American).<br>
-  🤖 AI-assisted workflow — agents, MCP and harnesses in daily development.<br>
+  🤖 AI-driven development — agents, MCP and harnesses in the loop, building full stack end to end.<br>
   📍 Born in Bahia, living in Rio de Janeiro since 2016.
 </p>
 
@@ -36,6 +36,9 @@
 <h2 align="left">🚀 Featured projects</h2>
 
 <div align="center">
+  <a href="https://github.com/brutal-dev/jsoncore">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=jsoncore&theme=dark&hide_border=true" alt="jsoncore" />
+  </a>
   <a href="https://github.com/brutal-dev/FOHCC">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=FOHCC&theme=dark&hide_border=true" alt="FOHCC" />
   </a>
@@ -48,6 +51,7 @@
 </div>
 
 <p align="left">
+  <strong>jsoncore</strong> — zero-dependency, byte-exact RFC 6902 surgical JSON editing engine for AI agents (OpenCode plugin): 99.5% success vs ≈95% baseline, −78.7–84.0% output tokens, 1,746/0 differential parity.<br>
   <strong>FOHCC</strong> — an unofficial rebuild, in Rust/egui, of the control center for the Fantech Octane HG23 headset: a from-scratch reverse-engineering project.<br>
   <strong>Refrata4TV</strong> — brings the Refrata desktop player to Android TV, with D-pad support, a 10-foot UI, AV1 decoding and Chromecast.<br>
   <strong>TVSC</strong> — Android TV 9+ screen comfort: dimming overlay, night mode and time-window scheduling; D-pad, pt-BR/EN, WCAG 2.2 AA, MIT.
@@ -56,10 +60,10 @@
 <h2 align="left">🛠️ Tech stack</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,py,php,html,css,sass,bootstrap,mysql" alt="Languages, frameworks and databases" />
+  <img src="https://skillicons.dev/icons?i=js,py,php,html,css,sass,bootstrap,mysql,nodejs" alt="Languages, frameworks and databases" />
 </p>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,vscode,figma" alt="Tools and design" />
+  <img src="https://skillicons.dev/icons?i=git,vscode" alt="Tools" />
 </p>
 
 <!-- Tip: when you pick up React / TypeScript / Node.js, add them to the icon list above — recruiters filter by those keywords. -->
