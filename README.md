@@ -8,11 +8,11 @@
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3689c3&labelColor=445158&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
-  <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5eb253?style=for-the-badge&labelColor=445158" alt="Status: Full Stack in progress" />
-  <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Full%20Stack%20%7C%20AI-Driven-3689c3?style=for-the-badge&labelColor=445158" alt="Open to work: Full Stack | AI-Driven" />
-  <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5eb253&labelColor=445158&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
-  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=jsoncore%20%7C%20TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=2EA44F&labelColor=445158&style=for-the-badge" alt="Open source: jsoncore, TVSC, FOHCC, Refrata4TV" />
+  <img src="https://img.shields.io/static/v1?label=LANGUAGES&message=PT-BR%20native%20%7C%20English%20(US)%20C1&color=3689c3&labelColor=43535c&style=for-the-badge" alt="Languages: PT-BR native | English (US) C1" />
+  <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-6e8b8c?style=for-the-badge&labelColor=43535c" alt="Status: Full Stack in progress" />
+  <img src="https://img.shields.io/static/v1?label=OPEN%20TO%20WORK&message=Full%20Stack%20%7C%20AI-Driven&color=3689c3&labelColor=43535c&style=for-the-badge" alt="Open to work: Full Stack | AI-Driven" />
+  <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=6e8b8c&labelColor=43535c&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
+  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=jsoncore%20%7C%20TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=43535c&labelColor=43535c&style=for-the-badge" alt="Open source: jsoncore, TVSC, FOHCC, Refrata4TV" />
 </p>
 
 <h2 align="left">About me</h2>
