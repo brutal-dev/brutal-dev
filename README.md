@@ -1,10 +1,10 @@
-<h1 align="left">AI Driven Development — Full Stack</h1>
+<h1 align="left">AI Developer — Full Stack</h1>
 
 <p align="left">
   I'm <strong>Caíque Rodrigues Soares</strong>, known online as <strong>"BrutalDeath"</strong> — my IGN for years. I kept the identity and adapted it for development: <strong>BrutalDev</strong>.
 </p>
 <p align="left">
-  I'm an <strong>AI-driven Full Stack developer</strong> based in Rio de Janeiro, Brazil: with AI agents — MCP and harnesses in my daily loop — I build complete applications end to end, frontend, backend, tooling and docs. Always learning, always shipping.
+  I'm an <strong>AI Developer - Full Stack</strong> based in Rio de Janeiro, Brazil: with AI agents — MCP and harnesses in my daily loop — I build complete applications end to end, frontend, backend, tooling and docs. Always learning, always shipping.
 </p>
 
 <p align="left">
