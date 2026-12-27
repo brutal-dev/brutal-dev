@@ -37,16 +37,16 @@
 
 <div align="center">
   <a href="https://github.com/brutal-dev/jsoncore">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=jsoncore&theme=dark&hide_border=true" alt="jsoncore" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=brutal-dev&repo=jsoncore&theme=dark&hide_border=true" alt="jsoncore" />
   </a>
   <a href="https://github.com/brutal-dev/FOHCC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=FOHCC&theme=dark&hide_border=true" alt="FOHCC" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=brutal-dev&repo=FOHCC&theme=dark&hide_border=true" alt="FOHCC" />
   </a>
   <a href="https://github.com/brutal-dev/Refrata4TV">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=Refrata4TV&theme=dark&hide_border=true" alt="Refrata4TV" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=brutal-dev&repo=Refrata4TV&theme=dark&hide_border=true" alt="Refrata4TV" />
   </a>
   <a href="https://github.com/brutal-dev/TVSC">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=brutal-dev&repo=TVSC&theme=dark&hide_border=true" alt="TVSC" />
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=brutal-dev&repo=TVSC&theme=dark&hide_border=true" alt="TVSC" />
   </a>
 </div>
 
@@ -71,9 +71,9 @@
 <h2 align="left">📊 GitHub stats</h2>
 
 <div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true&bg_color=445158&title_color=fcfcfc&icon_color=5eb253&text_color=fcfcfc" alt="GitHub stats" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api?username=brutal-dev&show_icons=true&theme=dark&hide_border=true&bg_color=445158&title_color=fcfcfc&icon_color=5eb253&text_color=fcfcfc" alt="GitHub stats" />
   <img height="150" src="https://streak-stats.demolab.com?user=brutal-dev&locale=en&mode=daily&theme=dark&hide_border=true&border_radius=0&date_format=j%20M%5B%20Y%5D&order=3&background=445158&ring=5eb253&fire=fcfcfc&currStreakNum=fcfcfc&currStreakLabel=fcfcfc&sideNums=fcfcfc&sideLabels=fcfcfc&dates=fcfcfc" alt="GitHub streak" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true&bg_color=445158&title_color=fcfcfc&text_color=fcfcfc" alt="Top languages" />
+  <img height="150" src="https://github-stats-extended.vercel.app/api/top-langs/?username=brutal-dev&layout=compact&theme=dark&hide_border=true&bg_color=445158&title_color=fcfcfc&text_color=fcfcfc" alt="Top languages" />
 </div>
 
 <h2 align="left">🤝 Let's connect</h2>
@@ -87,6 +87,6 @@
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" />
   </a>
   <a href="mailto:caiquerds@yahoo.com">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email" />
+    <img src="https://raw.githubusercontent.com/brutal-dev/brutal-dev/main/assets/email.svg" width="52" height="40" alt="Email" />
   </a>
 </p>
