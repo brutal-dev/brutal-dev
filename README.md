@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/STATUS-Full%20Stack%20in%20progress-5eb253?style=for-the-badge&labelColor=43535c" alt="Status: Full Stack in progress" />
   <img src="https://img.shields.io/static/v1?label=OPEN%20TO%20WORK&message=Full%20Stack%20%7C%20AI-Driven&color=3689c3&labelColor=43535c&style=for-the-badge" alt="Open to work: Full Stack | AI-Driven" />
   <img src="https://img.shields.io/static/v1?label=AI%20WORKFLOW&message=agents%20%7C%20MCP%20%7C%20harnesses&color=5eb253&labelColor=43535c&style=for-the-badge" alt="AI workflow: agents, MCP, harnesses" />
-  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=jsoncore%20%7C%20TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=3689c3&labelColor=43535c&style=for-the-badge" alt="Open source: jsoncore, TVSC, FOHCC, Refrata4TV" />
+  <img src="https://img.shields.io/static/v1?label=OPEN%20SOURCE&message=art-in-frame%20%7C%20jsoncore%20%7C%20TVSC%20%7C%20FOHCC%20%7C%20Refrata4TV&color=3689c3&labelColor=43535c&style=for-the-badge" alt="Open source: jsoncore, TVSC, FOHCC, Refrata4TV" />
 </p>
 
 <h2 align="left">About me</h2>
@@ -36,6 +36,9 @@
 <h2 align="left">🚀 Featured projects</h2>
 
 <div align="center">
+  <a href="https://github.com/brutal-dev/art-in-frame">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=brutal-dev&repo=art-in-frame&theme=dark&hide_border=true" alt="art-in-frame" />
+  </a>
   <a href="https://github.com/brutal-dev/jsoncore">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=brutal-dev&repo=jsoncore&theme=dark&hide_border=true" alt="jsoncore" />
   </a>
@@ -51,6 +54,7 @@
 </div>
 
 <p align="left">
+  <strong>art-in-frame</strong> — open-source Android TV screensaver: public-domain artworks in realistic digital frames, built end to end through an 8-stage SDLC pipeline with AI agents in the loop; published release (signed APK/AAB) on GitHub.<br>
   <strong>jsoncore</strong> — zero-dependency, byte-exact RFC 6902 surgical JSON editing engine for AI agents (OpenCode plugin): 99.5% success vs ≈95% baseline, −78.7–84.0% output tokens, 1,746/0 differential parity.<br>
   <strong>FOHCC</strong> — an unofficial rebuild, in Rust/egui, of the control center for the Fantech Octane HG23 headset: a from-scratch reverse-engineering project.<br>
   <strong>Refrata4TV</strong> — brings the Refrata desktop player to Android TV, with D-pad support, a 10-foot UI, AV1 decoding and Chromecast.<br>
@@ -60,13 +64,12 @@
 <h2 align="left">🛠️ Tech stack</h2>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,py,php,html,css,sass,bootstrap,mysql,nodejs" alt="Languages, frameworks and databases" />
+  <img src="https://skillicons.dev/icons?i=js,ts,kotlin,rust,py,php,html,css,sass,bootstrap,mysql,nodejs" alt="Languages, frameworks and databases" />
 </p>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,vscode" alt="Tools" />
 </p>
 
-<!-- Tip: when you pick up React / TypeScript / Node.js, add them to the icon list above — recruiters filter by those keywords. -->
 
 <h2 align="left">📊 GitHub stats</h2>
 
